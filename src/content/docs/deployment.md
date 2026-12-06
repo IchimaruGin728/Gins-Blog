@@ -1,4 +1,5 @@
 ---
+
 title: "Deployment Matrix"
 description: "A guide to initializing your node"
 order: 3
@@ -11,6 +12,7 @@ Deploying Gins-Blog requires an active Cloudflare account and Wrangler CLI confi
 ## Prerequisites
 
 Ensure you have the following installed:
+
 - `Node.js >= 24.0.0`
 - `npm` or `pnpm`
 - Cloudflare Wrangler (`npm i -g wrangler`)
@@ -52,6 +54,7 @@ wrangler d1 execute gins-db --file=./db/migrations/0000_schema.sql --remote
 Once the database is primed and the bindings are set, you can deploy the application globally.
 
 Keep the two Cloudflare tokens separate:
+
 - `CLOUDFLARE_API_TOKEN` for CI or manual deploys with Workers permissions
 - `CLOUDFLARE_MEDIA_API_TOKEN` for runtime Images/Stream uploads inside the blog Worker
 

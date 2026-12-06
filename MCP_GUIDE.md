@@ -5,6 +5,7 @@ This blog implements the **Model Context Protocol (MCP)**, allowing AI agents (l
 ## 🚀 Capabilities
 
 Once connected, your AI agent can:
+
 - **Search Posts**: Find articles by keywords (`search_posts`).
 - **Draft Content**: Create new post drafts directly in your database (`draft_post`).
 - **Analyze Comments**: Fetch recent comments for moderation or sentiment analysis (`analyze_comments`).
@@ -56,14 +57,14 @@ For agents that support `openclaw.json` or standard MCP over stdio:
           "command": "node",
           "args": ["scripts/mcp-client.js"],
           "env": {
-            "BLOG_URL": "https://your-deployed-blog.com" 
+            "BLOG_URL": "https://your-deployed-blog.com"
           }
         }
       }
     }
     ```
 
-3.  Instruct your agent: *"Load the MCP server defined in openclaw.json"*.
+3.  Instruct your agent: _"Load the MCP server defined in openclaw.json"_.
 
 ---
 
@@ -72,16 +73,19 @@ For agents that support `openclaw.json` or standard MCP over stdio:
 Before connecting to an external agent, you can verify your MCP server is working correctly using the provided test script.
 
 1.  **Start your local server**:
+
     ```bash
     npm run dev
     ```
 
 2.  **Run the test script** in a new terminal:
+
     ```bash
     node scripts/test-mcp.js
     ```
 
     You should see output similar to:
+
     ```
     🔌 Connecting to MCP Endpoint: http://localhost:4321/api/mcp...
     1️⃣  Testing 'initialize' (List Tools)...
@@ -96,11 +100,13 @@ Before connecting to an external agent, you can verify your MCP server is workin
 Here are some things you can ask your connected AI:
 
 #### **Content Creation**
+
 > "Check my recent posts using `search_posts`. Based on topics I haven't covered lately, draft a new blog post title and outline about 'The Future of Edge Computing'."
 
 > "Write a draft post about my trip to Kyoto using the `draft_post` tool. Title it 'Kyoto Diaries'."
 
 #### **Analytics & Management**
+
 > "Use `check_analytics` to tell me how my blog is performing today. Which post is the most popular?"
 
 > "Analyze the last 10 comments with `analyze_comments`. Are there any spam or negative comments I should be worried about?"
@@ -110,4 +116,4 @@ Here are some things you can ask your connected AI:
 ## 🛠️ Troubleshooting
 
 -   **Connection Refused**: Ensure `BLOG_URL` in your config points to the **deployed** version of your blog (e.g., `https://blog.ichimarugin728.com`), not `localhost`, unless you are running `npm run dev` locally.
--   **Method Not Found**: Ensure you have redeployed your blog *after* adding the MCP endpoint code.
+-   **Method Not Found**: Ensure you have redeployed your blog _after_ adding the MCP endpoint code.

@@ -14,6 +14,7 @@ We use a strict branching workflow to ensure stability:
 ## Getting Started
 
 1. **Fork and Clone**
+
    ```bash
    git clone https://github.com/YOUR_USERNAME/gins-blog.git
    cd gins-blog
@@ -21,6 +22,7 @@ We use a strict branching workflow to ensure stability:
 
 2. **Checkout the Dev Branch**
    Always start your work from `dev`, not `main`.
+
    ```bash
    git checkout dev
    git checkout -b feature/your-feature-name
@@ -28,12 +30,14 @@ We use a strict branching workflow to ensure stability:
 
 3. **Install Dependencies**
    We use `npm` for dependency management.
+
    ```bash
    npm install
    ```
 
 4. **Environment Setup**
    Copy `.dev.vars.example` (if available) or create `.dev.vars` with necessary keys:
+
    ```
    # Required for local development
    DB=...
@@ -44,6 +48,7 @@ We use a strict branching workflow to ensure stability:
    ```
 
 5. **Run Local Server**
+
    ```bash
    npm run dev
    ```
@@ -52,21 +57,25 @@ We use a strict branching workflow to ensure stability:
 
 1. **Make Changes**: Implement your feature or fix.
 2. **Database Changes**: If you modify the schema (`db/schema.ts`), generate migrations:
+
    ```bash
    npm run db:generate
    ```
-   *Note: For local testing with D1, use `npm run db:migrate:local` or `wrangler d1 execute`.*
+
+   _Note: For local testing with D1, use `npm run db:migrate:local` or `wrangler d1 execute`._
 
 3. **Testing**: Ensure your changes work locally and don't break existing functionality.
 
 ## Submitting Changes
 
 1. **Commit**: Use descriptive commit messages.
+
    ```bash
    git commit -m "feat: add amazing new feature"
    ```
 
 2. **Push**:
+
    ```bash
    git push origin feature/your-feature-name
    ```

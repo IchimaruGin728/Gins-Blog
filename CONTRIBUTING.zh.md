@@ -14,6 +14,7 @@
 ## 快速开始 (Getting Started)
 
 1. **Fork 和 Clone**
+
    ```bash
    git clone https://github.com/YOUR_USERNAME/gins-blog.git
    cd gins-blog
@@ -21,6 +22,7 @@
 
 2. **切换到 Dev 分支**
    始终从 `dev` 分支开始工作，而不是 `main`。
+
    ```bash
    git checkout dev
    git checkout -b feature/your-feature-name
@@ -28,12 +30,14 @@
 
 3. **安装依赖**
    我们使用 `npm` 进行依赖管理。
+
    ```bash
    npm install
    ```
 
 4. **环境设置**
    复制 `.dev.vars.example`（如果有）或创建 `.dev.vars` 并填入必要的密钥：
+
    ```
    # 本地开发所需
    DB=...
@@ -44,6 +48,7 @@
    ```
 
 5. **运行本地服务器**
+
    ```bash
    npm run dev
    ```
@@ -52,21 +57,25 @@
 
 1. **修改代码**：实现你的功能或修复。
 2. **数据库变更**：如果你修改了 schema (`db/schema.ts`)，请生成迁移文件：
+
    ```bash
    npm run db:generate
    ```
-   *注意：对于使用 D1 的本地测试，请使用 `npm run db:migrate:local` 或 `wrangler d1 execute`。*
+
+   _注意：对于使用 D1 的本地测试，请使用 `npm run db:migrate:local` 或 `wrangler d1 execute`。_
 
 3. **测试**：确保你的更改在本地工作正常，且没有破坏现有功能。
 
 ## 提交更改 (Submitting Changes)
 
 1. **提交 (Commit)**：使用描述性的提交信息。
+
    ```bash
    git commit -m "feat: add amazing new feature"
    ```
 
 2. **推送 (Push)**：
+
    ```bash
    git push origin feature/your-feature-name
    ```

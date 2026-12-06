@@ -1,4 +1,5 @@
 ---
+
 title: "简介"
 description: "从零开始认识 Gins-Blog 的全栈架构"
 order: 1
@@ -25,6 +26,7 @@ Gins-Blog 不是一个传统的 WordPress 或基于服务端的动态博客。�
 ## 文档导览
 
 在左侧导航栏中，您可以找到：
+
 1. **[简介](/zh/docs/introduction)**：带您快速浏览本生态的核心概念。
 2. **[架构设计](/zh/docs/architecture)**：深度解析 Astro + Hono + D1 的混合渲染如何协同工作。
 3. **[部署指南](/zh/docs/deployment)**：涵盖从拉取代码到全自动上线 Cloudflare 的完整向导式教程。

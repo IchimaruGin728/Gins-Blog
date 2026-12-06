@@ -2,9 +2,9 @@
 	"name": "gins-blog",
 	"type": "module",
 	"version": "1.0.0",
-	"packageManager": "pnpm@10.33.0",
+	"packageManager": "pnpm@12.26.0",
 	"engines": {
-		"node": ">=25.9.0"
+		"node": ">=26.14.0"
 	},
 	"scripts": {
 		"dev": "astro dev",
@@ -33,7 +33,7 @@
 		"@fontsource-variable/inter": "latest",
 		"@fontsource-variable/jetbrains-mono": "latest",
 		"@fontsource-variable/outfit": "latest",
-		"@hono/zod-validator": "jsr:@hono/zod-validator@^0.7.6",
+		"@hono/zod-validator": "jsr:@hono/zod-validator@^0.9.1",
 		"@oslojs/crypto": "latest",
 		"@oslojs/encoding": "latest",
 		"@resvg/resvg-wasm": "latest",
@@ -42,15 +42,15 @@
 		"astro-loading-indicator": "latest",
 		"astro-remote": "latest",
 		"drizzle-orm": "latest",
-		"hono": "jsr:@hono/hono@^4.12.12",
+		"hono": "jsr:@hono/hono@^4.13.23",
 		"marked": "latest",
 		"minimist": "latest",
 		"oslo": "latest",
 		"preact": "latest",
 		"satori": "latest",
-		"typescript": "5.9.3",
+		"typescript": "6.0.3",
 		"ua-parser-js": "latest",
-		"zod": "^4.3.6"
+		"zod": "^4.6.7"
 	},
 	"devDependencies": {
 		"@biomejs/biome": "latest",
@@ -66,5 +66,11 @@
 		"inquirer": "latest",
 		"unocss": "latest",
 		"wrangler": "latest"
+	},
+	"pnpm": {
+		"onlyBuiltDependencies": [
+			"esbuild",
+			"workerd"
+		]
 	}
 }

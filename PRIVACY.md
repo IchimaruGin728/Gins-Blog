@@ -7,15 +7,19 @@ Thank you for visiting Gin's Blog. We respect your privacy and are committed to 
 ## 1. Information We Collect / 我们收集的信息
 
 ### 1.1 Automatically Collected Data / 自动收集的数据
+
 When you visit our site, we may collect minimal technical data to optimize your experience and ensure security:
 当您访问我们的网站时，我们可能会收集最少量的技术数据以优化您的体验并确保安全：
+
 - **Network Info / 网络信息**: IP address, ISP, connection type (e.g., WiFi/4G) for routing optimization. / IP 地址、ISP、连接类型（如 WiFi/4G），用于路由优化。
 - **Device Metrics / 设备指标**: Screen resolution, device memory, and CPU concurrency to determine optimal content rendering quality. / 屏幕分辨率、设备内存和 CPU 并发数，用于决定最佳的内容渲染质量。
 - **Location Data / 位置数据**: Approximate location (City/Country) derived from IP address for analytics purposes. / 基于 IP 地址的大致位置（城市/国家），用于统计分析。
 
 ### 1.2 User Account Data / 用户账户数据
+
 If you choose to log in via third-party OAuth providers (GitHub, Google, Discord), we store only the public information provided by them:
 如果您选择通过第三方 OAuth 提供商（GitHub、Google、Discord）登录，我们仅存储其提供的公开信息：
+
 - Username / 用户名
 - Public Email Address / 公开电子邮件地址
 - Avatar URL / 头像链接
@@ -40,9 +44,10 @@ You have full control over your data. Upon request, or by using the "Logout & Cl
 ## 5. Third-Party Services / 第三方服务
 
 We use the following services which may process data: / 我们使用以下可能处理数据的服务：
+
 - **Cloudflare**: Hosting, Security, and Edge Computing. / 托管、安全和边缘计算。
 - **OAuth Providers**: GitHub, Google, Discord (for authentication only). / 身份验证服务。
 
 ---
 
-*This project is open source. You can audit the code at [GitHub Repository](https://github.com/YourUsername/Gins-Blog).* / *本项目是开源的。您可以在 [GitHub 仓库](https://github.com/YourUsername/Gins-Blog) 审计代码。*
+_This project is open source. You can audit the code at [GitHub Repository](https://github.com/YourUsername/Gins-Blog)._ / _本项目是开源的。您可以在 [GitHub 仓库](https://github.com/YourUsername/Gins-Blog) 审计代码。_
